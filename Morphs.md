@@ -7,6 +7,8 @@
 
 ## Morphs Zev0
 
+- Zev0 Growing Up [Female(s)](https://www.daz3d.com/growing-up-for-genesis-8-female-s)  & [Male(s)](https://www.daz3d.com/growing-up-for-genesis-8-male-s)
+- [Zev0 Growing Up Faces](https://www.daz3d.com/growing-up-faces-for-genesis-3--8-females)
 - [Zev0 Aging Morphs](https://www.daz3d.com/aging-morphs-bundle-for-genesis-8-female-s-and-male-s)
 
 ### Breast
