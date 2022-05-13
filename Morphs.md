@@ -3,6 +3,7 @@
 - [Super Geometry Remastered](https://www.renderosity.com/rr/mod/bcs/super-geometry-remastered-g8-and-8-1-female-s-/144817)
 - EJ Body Shape And Detail [Female(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-female-s) & [Male(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-male-s)
 - EJ Face Morphs and Details [Female(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-females) & [Male(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-male)
+- [Musculature HD](https://www.daz3d.com/musculature-hd-morphs-bundle-for-genesis-8)
 
 
 ## Age
