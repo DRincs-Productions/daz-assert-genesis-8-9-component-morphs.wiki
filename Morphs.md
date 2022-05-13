@@ -11,6 +11,10 @@
 ## Leg
 - [Z Glamorous Leg](https://www.daz3d.com/z-glamorous-leg-shapes-and-pose-mega-set)
 
+### Glute
+
+- [Z Natural Glute Morphs and Pose](https://www.daz3d.com/z-natural-glute-morphs-and-pose-mega-set-for-genesis-8-and-81-females)
+
 
 ## EJ
 
