@@ -11,3 +11,9 @@
 
 ## Leg
 - [Z Glamorous Leg](https://www.daz3d.com/z-glamorous-leg-shapes-and-pose-mega-set)
+
+
+## EJ
+
+- EJ Body Shape And Detail [Female(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-female-s) & [Male(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-male-s)
+- EJ Face Morphs and Details [Female(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-females) & [Male(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-male)
