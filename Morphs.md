@@ -1,6 +1,8 @@
 
 - [Super Curves Remastered](https://www.renderosity.com/rr/mod/bcs/super-curves-body-morphs-g8f/144201)
 - [Super Geometry Remastered](https://www.renderosity.com/rr/mod/bcs/super-geometry-remastered-g8-and-8-1-female-s-/144817)
+- EJ Body Shape And Detail [Female(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-female-s) & [Male(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-male-s)
+- EJ Face Morphs and Details [Female(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-females) & [Male(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-male)
 
 ### Breast
 
@@ -14,9 +16,3 @@
 ### Glute
 
 - [Z Natural Glute Morphs and Pose](https://www.daz3d.com/z-natural-glute-morphs-and-pose-mega-set-for-genesis-8-and-81-females)
-
-
-## EJ
-
-- EJ Body Shape And Detail [Female(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-female-s) & [Male(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-male-s)
-- EJ Face Morphs and Details [Female(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-females) & [Male(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-male)
