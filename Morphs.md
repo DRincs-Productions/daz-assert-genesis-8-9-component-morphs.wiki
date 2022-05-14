@@ -5,7 +5,7 @@
 - EJ Face Morphs and Details [Female(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-females) & [Male(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-male)
 - [Musculature HD](https://www.daz3d.com/musculature-hd-morphs-bundle-for-genesis-8)
 - Hips Waist Stomach Morphs [Vol 1](https://www.renderosity.com/rr/mod/bcs/hips-waist-stomach-morphs-for-g8f-vol-1/121656) & [Vol 2](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=128553)
-
+- [NG HD Navel Morphs](https://www.daz3d.com/ng-hd-navel-morphs-for-genesis-8-and-81-female)
 
 ## Age
 - Zev0 Aging Face Details [Female(s)](https://www.daz3d.com/aging-face-details-hd-for-genesis-3-and-8-females) & [Male(s)](https://www.daz3d.com/aging-face-details-hd-for-genesis-3-and-8-males)
