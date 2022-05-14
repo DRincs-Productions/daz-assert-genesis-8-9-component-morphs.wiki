@@ -4,6 +4,7 @@
 - EJ Body Shape And Detail [Female(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-female-s) & [Male(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-male-s)
 - EJ Face Morphs and Details [Female(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-females) & [Male(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-male)
 - [Musculature HD](https://www.daz3d.com/musculature-hd-morphs-bundle-for-genesis-8)
+- Hips Waist Stomach Morphs [Vol 1](https://www.renderosity.com/rr/mod/bcs/hips-waist-stomach-morphs-for-g8f-vol-1/121656) & [Vol 2](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=128553)
 
 
 ## Age
