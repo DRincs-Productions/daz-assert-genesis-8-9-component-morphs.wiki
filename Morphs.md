@@ -27,6 +27,11 @@
 
 - [Z Natural Glute Morphs and Pose](https://www.daz3d.com/z-natural-glute-morphs-and-pose-mega-set-for-genesis-8-and-81-females)
 
+## Zeddicuss
+
+- [Z Beautifully Strong](https://www.daz3d.com/z-beautifully-strong-shape-and-pose-mega-set)
+- [Z All About Action Shape](https://www.daz3d.com/z-all-about-action-shape-and-pose-mega-set)
+- [Z Exotic Beauty Shape](https://www.daz3d.com/z-exotic-beauty-shape-and-poses-mega-set)
 
 ## Morphs Zev0
 
