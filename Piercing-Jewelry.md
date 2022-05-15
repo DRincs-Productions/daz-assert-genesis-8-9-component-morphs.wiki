@@ -4,3 +4,5 @@
 
 ## Jewelry 
 - [Daphne Jewelry](https://www.daz3d.com/vrv-daphne-jewelry)
+- [Hazel Jewelry](https://www.daz3d.com/vrv-hazel-jewelry)
+
