@@ -1,1 +1,2 @@
 - [Glasses Bundle](https://www.daz3d.com/glasses-bundle-for-genesis-8-and-81)
+- [Alt Style Glasses](https://www.daz3d.com/alt-style-glasses-for-genesis-8-males-and-females)
