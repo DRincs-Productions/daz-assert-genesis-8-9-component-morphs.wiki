@@ -14,7 +14,7 @@
 - [Zev0 Growing Up Faces](https://www.daz3d.com/growing-up-faces-for-genesis-3--8-females)
 - [Zev0 Aging Morphs](https://www.daz3d.com/aging-morphs-bundle-for-genesis-8-female-s-and-male-s)
 
-### Breast
+## Breast
 
 - [Soto Breast Utilities 2](https://www.daz3d.com/breast-utilities-2-for-genesis-8-and-81-females)
 - [HS dForce Breast 2](https://www.daz3d.com/hs-dforce-hip-and-breast-v2-for-genesis-3-8-and-81-females)
@@ -24,7 +24,7 @@
 
 - [Z Glamorous Leg](https://www.daz3d.com/z-glamorous-leg-shapes-and-pose-mega-set)
 
-### Glute
+## Glute
 
 - [Z Natural Glute Morphs and Pose](https://www.daz3d.com/z-natural-glute-morphs-and-pose-mega-set-for-genesis-8-and-81-females)
 
