@@ -6,6 +6,9 @@
 - [Musculature HD](https://www.daz3d.com/musculature-hd-morphs-bundle-for-genesis-8)
 - Hips Waist Stomach Morphs [Vol 1](https://www.renderosity.com/rr/mod/bcs/hips-waist-stomach-morphs-for-g8f-vol-1/121656) & [Vol 2](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=128553)
 - [NG HD Navel Morphs](https://www.daz3d.com/ng-hd-navel-morphs-for-genesis-8-and-81-female)
+* Genesis 8 Female Body Morph Resource Kit [1](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit), [2](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-2), & [3](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-3)
+* [NG HD Navel](https://www.daz3d.com/ng-hd-navel-morphs-for-genesis-8-and-81-female)
+
 
 ## Age
 
@@ -30,16 +33,22 @@
 
 ## Zeddicuss
 
-- [Z Beautifully Strong](https://www.daz3d.com/z-beautifully-strong-shape-and-pose-mega-set)
-- [Z All About Action Shape](https://www.daz3d.com/z-all-about-action-shape-and-pose-mega-set)
-- [Z Exotic Beauty Shape](https://www.daz3d.com/z-exotic-beauty-shape-and-poses-mega-set)
+* [Z Beautifully Strong](https://www.daz3d.com/z-beautifully-strong-shape-and-pose-mega-set)
+* [Z All About Action Shape](https://www.daz3d.com/z-all-about-action-shape-and-pose-mega-set)
+* [Z Exotic Beauty Shape](https://www.daz3d.com/z-exotic-beauty-shape-and-poses-mega-set)
+* [Z Late Teen Years](https://www.daz3d.com/z-late-teen-years-shape-and-pose-mega-set)
+* [Z Husky Guy Shape](https://www.daz3d.com/z-husky-guy-shape-preset-and-poses-for-genesis-8-male)
+* [Z Kissable Lip Shapes](https://www.daz3d.com/z-kissable-lip-shapes-and-expressions-for-genesis-81)
+* [Z All Natural Morphs](https://www.daz3d.com/z-all-natural-morphs-and-pose-mega-set)
+* [Z Glamorous Curves](https://www.daz3d.com/z-glamorous-curves-shape-and-pose-mega-set)
+
 
 ## Morphs Zev0
 
-- [Zev0 Vascularity HD](https://www.daz3d.com/vascularity-hd-for-genesis-8-female-and-male)
-- [200 Plus Head and Face Morphs](https://www.daz3d.com/200-plus-head-and-face-morphs-bundle-for-genesis-8-female-s-and-male-s)
-- [Zev0 Bend Control](https://www.daz3d.com/bend-control-bundle-for-genesis-8-female-s-and-male-s)
-- [Zev0 Body Diversity Morphs](https://www.daz3d.com/body-diversity-morphs-for-genesis-8-females)
-- [Zev0 Body Mixer Bundle](https://www.daz3d.com/body-mixer-bundle-for-genesis-3-and-8-male-and-female)
-- [Zev0 Skin Folds & Creases HD](https://www.daz3d.com/skin-folds-creases-hd-for-genesis-3-and-8-bundle)
+* [Zev0 Vascularity HD](https://www.daz3d.com/vascularity-hd-for-genesis-8-female-and-male)
+* [200 Plus Head and Face Morphs](https://www.daz3d.com/200-plus-head-and-face-morphs-bundle-for-genesis-8-female-s-and-male-s)
+* [Zev0 Bend Control](https://www.daz3d.com/bend-control-bundle-for-genesis-8-female-s-and-male-s)
+* [Zev0 Body Diversity Morphs](https://www.daz3d.com/body-diversity-morphs-for-genesis-8-females)
+* [Zev0 Body Mixer Bundle](https://www.daz3d.com/body-mixer-bundle-for-genesis-3-and-8-male-and-female)
+* [Zev0 Skin Folds & Creases HD](https://www.daz3d.com/skin-folds-creases-hd-for-genesis-3-and-8-bundle)
 
