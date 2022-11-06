@@ -41,6 +41,8 @@
 * [Z Kissable Lip Shapes](https://www.daz3d.com/z-kissable-lip-shapes-and-expressions-for-genesis-81)
 * [Z All Natural Morphs](https://www.daz3d.com/z-all-natural-morphs-and-pose-mega-set)
 * [Z Glamorous Curves](https://www.daz3d.com/z-glamorous-curves-shape-and-pose-mega-set)
+* [Z Hollywood Glam](https://www.daz3d.com/z-hollywood-glam-shape-and-pose-mega-set)
+* [Z Summer Beauty Shape and Pose Mega Set](https://www.daz3d.com/z-summer-beauty-shape-and-pose-mega-set)
 
 
 ## Morphs Zev0
