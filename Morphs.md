@@ -43,6 +43,7 @@
 * [Z Glamorous Curves](https://www.daz3d.com/z-glamorous-curves-shape-and-pose-mega-set)
 * [Z Hollywood Glam](https://www.daz3d.com/z-hollywood-glam-shape-and-pose-mega-set)
 * [Z Summer Beauty Shape and Pose Mega Set](https://www.daz3d.com/z-summer-beauty-shape-and-pose-mega-set)
+* [Z Petite Belle](https://www.daz3d.com/z-petite-belle-shape-and-pose-mega-set-for-genesis-8-and-81-females)
 
 
 ## Morphs Zev0
@@ -53,5 +54,4 @@
 * [Zev0 Body Diversity Morphs](https://www.daz3d.com/body-diversity-morphs-for-genesis-8-females)
 * [Zev0 Body Mixer Bundle](https://www.daz3d.com/body-mixer-bundle-for-genesis-3-and-8-male-and-female)
 * [Zev0 Skin Folds & Creases HD](https://www.daz3d.com/skin-folds-creases-hd-for-genesis-3-and-8-bundle)
-* [Z Petite Belle](https://www.daz3d.com/z-petite-belle-shape-and-pose-mega-set-for-genesis-8-and-81-females)
 
