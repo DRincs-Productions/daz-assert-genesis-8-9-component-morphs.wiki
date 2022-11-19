@@ -44,6 +44,7 @@
 * [Z Hollywood Glam](https://www.daz3d.com/z-hollywood-glam-shape-and-pose-mega-set)
 * [Z Summer Beauty Shape and Pose Mega Set](https://www.daz3d.com/z-summer-beauty-shape-and-pose-mega-set)
 * [Z Petite Belle](https://www.daz3d.com/z-petite-belle-shape-and-pose-mega-set-for-genesis-8-and-81-females)
+* [Z Style Icons Body Shapes](https://www.daz3d.com/z-style-icons-body-shapes-and-poses-mega-set-for-genesis-8-female)
 
 
 ## Morphs Zev0
