@@ -31,7 +31,8 @@
 
 - [Z Natural Glute Morphs and Pose](https://www.daz3d.com/z-natural-glute-morphs-and-pose-mega-set-for-genesis-8-and-81-females)
 
-## Zeddicuss
+## Varius
+### Zeddicuss
 
 * [Z Beautifully Strong](https://www.daz3d.com/z-beautifully-strong-shape-and-pose-mega-set)
 * [Z All About Action Shape](https://www.daz3d.com/z-all-about-action-shape-and-pose-mega-set)
@@ -48,7 +49,7 @@
 * [Z Cool and Hip](https://www.daz3d.com/z-cool-and-hip-shape-and-pose-mega-set)
 
 
-## Morphs Zev0
+### Morphs Zev0
 
 * [Zev0 Vascularity HD](https://www.daz3d.com/vascularity-hd-for-genesis-8-female-and-male)
 * [200 Plus Head and Face Morphs](https://www.daz3d.com/200-plus-head-and-face-morphs-bundle-for-genesis-8-female-s-and-male-s)
