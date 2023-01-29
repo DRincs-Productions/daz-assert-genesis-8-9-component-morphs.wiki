@@ -31,6 +31,9 @@
 
 - [Z Natural Glute Morphs and Pose](https://www.daz3d.com/z-natural-glute-morphs-and-pose-mega-set-for-genesis-8-and-81-females)
 
+## Lips
+* [Z Kissable Lip Shapes](https://www.daz3d.com/z-kissable-lip-shapes-and-expressions-for-genesis-81)
+
 ## Varius
 ### Zeddicuss
 
@@ -39,7 +42,6 @@
 * [Z Exotic Beauty Shape](https://www.daz3d.com/z-exotic-beauty-shape-and-poses-mega-set)
 * [Z Late Teen Years](https://www.daz3d.com/z-late-teen-years-shape-and-pose-mega-set)
 * [Z Husky Guy Shape](https://www.daz3d.com/z-husky-guy-shape-preset-and-poses-for-genesis-8-male)
-* [Z Kissable Lip Shapes](https://www.daz3d.com/z-kissable-lip-shapes-and-expressions-for-genesis-81)
 * [Z All Natural Morphs](https://www.daz3d.com/z-all-natural-morphs-and-pose-mega-set)
 * [Z Glamorous Curves](https://www.daz3d.com/z-glamorous-curves-shape-and-pose-mega-set)
 * [Z Hollywood Glam](https://www.daz3d.com/z-hollywood-glam-shape-and-pose-mega-set)
