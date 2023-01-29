@@ -47,6 +47,7 @@
 * [Z Petite Belle](https://www.daz3d.com/z-petite-belle-shape-and-pose-mega-set-for-genesis-8-and-81-females)
 * [Z Style Icons Body Shapes](https://www.daz3d.com/z-style-icons-body-shapes-and-poses-mega-set-for-genesis-8-female)
 * [Z Cool and Hip](https://www.daz3d.com/z-cool-and-hip-shape-and-pose-mega-set)
+* [Z Yoga Beauty Flow, Shape, and Pose Mega Set](https://www.daz3d.com/z-yoga-beauty-flow-shape-and-pose-mega-set)
 
 
 ### Morphs Zev0
