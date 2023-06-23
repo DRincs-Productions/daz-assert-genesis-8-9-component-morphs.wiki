@@ -6,4 +6,4 @@
 - [Ultimate Freckles](https://www.daz3d.com/ultimate-freckles-for-genesis-8-and-3-females-and-males)
 - [Sun-kissed Facial Freckles](https://www.daz3d.com/sun-kissed-facial-freckles-for-genesis-3-8-and-81-females)
 - [Iray WetFX 2](https://www.daz3d.com/iray-wetfx-2)
-- [Ultimate Skin Moisture v1.2 Sexy When Wet Bundle!](https://www.cgbytes.com/store/cat/11034_Daz-Genesis-8-1-Males/sku/64052_Ultimate-Skin-Moisture-v1-2-Sexy-When-Wet-Bundle!)
+- [USM 2 PRO – Soaking Wet Fades ADD-ON G8,8.1,9 F&M](https://www.renderotica.com/store/sku/66974_USM-2-PRO-Soaking-Wet-Fades-ADD-ON-G8-8-1-9-F-M)
