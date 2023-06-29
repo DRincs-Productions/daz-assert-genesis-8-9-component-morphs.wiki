@@ -20,7 +20,9 @@
 ## Breast
 
 - [Soto Breast Utilities 2](https://www.daz3d.com/breast-utilities-2-for-genesis-8-and-81-females) - g9
-- [HS dForce Breast 2](https://www.daz3d.com/hs-dforce-hip-and-breast-v2-for-genesis-3-8-and-81-females) - g9
+- [HS dForce Breast 2](https://www.daz3d.com/hs-dforce-hip-and-breast-v2-for-genesis-3-8-and-81-females) - g9       
+[![Tutorial](https://img.youtube.com/vi/lvnTX536zPM/default.jpg)](https://youtu.be/lvnTX536zPM)
+
 - [Z Natural Form Breast Shapeand Squishes](https://www.daz3d.com/z-natural-form-breast-shape-and-squishes-mega-set-for-genesis-8-and-81-female) - g9
 
 ## Leg
