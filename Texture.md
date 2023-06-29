@@ -7,3 +7,4 @@
 - [Sun-kissed Facial Freckles](https://www.daz3d.com/sun-kissed-facial-freckles-for-genesis-3-8-and-81-females) - g9
 - [Iray WetFX 2](https://www.daz3d.com/iray-wetfx-2) - g9
 - [USM 2 PRO – Soaking Wet Fades ADD-ON G8,8.1,9 F&M](https://www.renderotica.com/store/sku/66974_USM-2-PRO-Soaking-Wet-Fades-ADD-ON-G8-8-1-9-F-M) - g9
+- [Tanlines for Genesis 8.1 Female(s)](https://www.renderosity.com/marketplace/products/150601/tanlines-for-genesis-8-1-female-s-)
